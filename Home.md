@@ -1,4 +1,4 @@
-### 리덕스 사가 공식문서로 공부하기
+## 리덕스 사가 공식문서로 공부하기
 
 1. [Get started](https://redux-saga.js.org/docs/introduction/GettingStarted)
 2. [Beginner Tutorial](https://redux-saga.js.org/docs/introduction/BeginnerTutorial)
